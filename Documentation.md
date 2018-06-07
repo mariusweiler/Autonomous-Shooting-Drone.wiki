@@ -35,6 +35,4 @@ To move the Drone, the remote of the DJI was opened and we took out the main boa
 
 ### Communication between both Raspberries
 
-
-## Other features
 ### Connection to GitHub
