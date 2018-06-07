@@ -23,6 +23,7 @@ Here is the files that you'll find in the project folder :
 
 ### The flightController script
 
+### Installing NOOBS on the Raspberry
 
 ### Wiring the raspberry to the DJI remote
 To move the Drone, the remote of the DJI was opened and we took out the main board with the components needed.
