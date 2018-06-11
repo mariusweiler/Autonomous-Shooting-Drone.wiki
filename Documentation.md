@@ -24,9 +24,10 @@ Here is the files that you'll find in the project folder :
 ### The flightController script
 
 ### Installing NOOBS on the Raspberry
+To work with the OpenCV library, we had to use a 64GB (32GB could be used) SD card. We then had to install Noobs following instructions on the raspberry official website : [Install Noobs](https://www.raspberrypi.org/learning/software-guide/)
 
 ### Wiring the raspberry to the DJI remote
-To move the Drone, the remote of the DJI was opened and we took out the main board with the components needed.
+To move the Drone, the remote of the DJI was opened and we took out the main board with needed components.
 
 ### Using OpenCV to detect a person
 
