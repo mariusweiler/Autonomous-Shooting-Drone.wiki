@@ -21,9 +21,12 @@ In Mission controll you'll the following files :
 - Buzzer
   Script Controlling the buzzer to emit music during the flight
 
+![Shuttle controll box](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boite-shuttle.jpg?raw=true)
+_Shuttle control Box_
+
 In Shuttle controll you'll the following files :
 
-![Shuttle controll box](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boite-shuttle.jpg?raw=true)
+
 
 - 
 
@@ -152,6 +155,5 @@ _Jérémie working_
 ![Love at first sight](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/amour.jpg?raw=true)
 _Love at first sight, we would like to thank our pro welder Eric aka Le Poto Rico_
 ![rico](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/rico-soude.jpg?raw=true)
-
 
 
