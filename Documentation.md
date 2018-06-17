@@ -90,12 +90,12 @@ We tried the code and got this result :
 
 ![jerem1](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/25DE3158-F234-4E02-8225-1F5BA00656E0.png?raw=true)
 
-_For this image, the result is an array : [234,11,353,249] (image is rotated 180 degres when analyzed)_
+_For this image, the result is an array : [49,25,168,262]_
 
 
 ![jerem2](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/50DF6DCB-23B0-41BB-8009-FBA805E1C3ED.png?raw=true)
 
-_For this image, the result is an array : [49,25,168,262] (image is rotated 180 degres when analyzed)_
+_For this image, the result is an array : [234,11,353,249]_
 
 we clearly identified the return values from the pedestrianDetection function, which gives an array with : 
 * xA
