@@ -74,10 +74,10 @@ Middle : 164
 Low : 117
 
 We then wired the electric board to the Raspberry's Grovepi : 
-UP/DOWN command : 
-LEFT/RIGHT command : 
-FORWARD/BACKWARD command : 
-SLIDE LEFT/SLIDE RIGHT command : 
+* UP/DOWN command : GrovePi 2 - D3
+* LEFT/RIGHT command : Grovepi 1 - D6
+* FORWARD/BACKWARD command : Grovepi 1 - D3
+* SLIDE LEFT/SLIDE RIGHT command : Grovepi 1 - D5
 
 
 
@@ -164,7 +164,11 @@ To shoot, we imagined the following setup :
 
 
 ![Jeremie working](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/jeremie.png?raw=true)
+
 _Jérémie working_
+
 ![Love at first sight](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/amour.jpg?raw=true)
 _Love at first sight, we would like to thank our pro welder Eric aka Le Poto Rico_
+
+
 ![rico](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/rico-soude.jpg?raw=true)
