@@ -44,7 +44,8 @@ To move the Drone, the remote of the DJI was opened and we took out the main boa
 The idea is to replace the potentiometers by the raspberry's Groovepi analog PWM outputs.
 ![potentiometers](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/telecommande.jpg?raw=true)
 _4 Potentiometers of the remote, with ground - signal - 3.3V wires _
-<<photo de la tele commentée>>
+
+![remote opened](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/887BAF58-D2D4-4F45-AB55-AC30E7D3F68F.jpeg?raw=true)
 _DJI Phantom 2 remote opened, with components_
 
 The main board works like this : 
