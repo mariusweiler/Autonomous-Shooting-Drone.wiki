@@ -65,7 +65,7 @@ SLIDE LEFT/SLIDE RIGHT command :
 ### Using OpenCV to detect a person
 We used information found on this website : [Pedestrian detection](https://www.pyimagesearch.com/2015/11/09/pedestrian-detection-opencv/)
 
-We then used the code from the website, and modified it a bit so that we can directly give an image without saving it on the raspberry to gain time. We tried the code and got this result : 
+We then used the code from the website, and modified it a bit so that we can directly give an image without saving it on the raspberry to gain time. (To take a picture without saving it, [documentation here](https://www.pyimagesearch.com/2015/03/30/accessing-the-raspberry-pi-camera-with-opencv-and-python/) We tried the code and got this result : 
 <<img de jerem 1>>
 _For this image, the result is an array : []_
 <<img de jerem 2>>
