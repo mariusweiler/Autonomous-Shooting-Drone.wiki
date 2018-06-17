@@ -11,9 +11,9 @@ In Mission controll you'll the following files :
 * LCD Controll
   Script Controlling the LCD to display live informations
 * Communication Management class (Threaded)
-  Threaded class managing 
+  Threaded class creating a socket to send to shuttle control what information is needed (1 = height, 2 = position, 3 = shoot, 4=end)
 * Flight Server class
-  Class managing the received data from the drone 
+  Class creating a socket to receive information from shuttle control.
 * Test Detection script
   Script to try the person detection and get the values of the position of the rectangle around the person. Empty if nobody is found.
 
@@ -21,16 +21,18 @@ In Mission controll you'll the following files :
 _Shuttle control Box_
 
 In Shuttle controll you'll the following files :
-
-
-
-- 
-
-- 
-
-
-
-- 
+* Shuttle Flight Controller
+  Main script managing the flight and using other script and class to use sensors, camera, etc.
+* Shuttle Person Detection Script
+  Script used to get the position of the rectangle around the detected person
+* Shuttle Captor management
+  Script used to manage the relay of the pistol and get the altitude from the ultrasonic sensor
+* Shuttle Comm Management
+  Class socket connects to mission control socket to receive what mission control wants to be sent
+* Shuttle Send Mission Controll Data
+  Class sockets connects to mission control socket to send the information required
+* Test Pedestrian Detection
+  Script to test the pedestrian detection, prints the values when a person is detected and outputs an image on the desktop.
 
 # Installing NOOBS on the Raspberry
 To work with the OpenCV library, we had to use a 64GB (32GB could be used) SD card. We then had to install Noobs following instructions on the raspberry official website : [Install Noobs](https://www.raspberrypi.org/learning/software-guide/)
