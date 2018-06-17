@@ -1,4 +1,4 @@
-### Code architecture
+# Code architecture
 The main script manages the flight, and uses other Scripts and Classes to communicate with the devices it needs.
 
 In Mission controll you'll the following files :
@@ -23,12 +23,20 @@ In Mission controll you'll the following files :
 
 In Shuttle controll you'll the following files :
 
+![Shuttle controll box](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boite-shuttle.jpg?raw=true)
+
 - 
 
-### Installing NOOBS on the Raspberry
+- 
+
+
+
+- 
+
+# Installing NOOBS on the Raspberry
 To work with the OpenCV library, we had to use a 64GB (32GB could be used) SD card. We then had to install Noobs following instructions on the raspberry official website : [Install Noobs](https://www.raspberrypi.org/learning/software-guide/)
 
-### Wiring the raspberry to the DJI remote
+# Wiring the raspberry to the DJI remote
 To move the Drone, the remote of the DJI was opened and we took out the main board with needed components.
 The idea is to replace the potentiometers by the raspberry's Groovepi analog PWM outputs.
 
@@ -62,7 +70,7 @@ SLIDE LEFT/SLIDE RIGHT command :
 
 
 
-### Using OpenCV to detect a person
+# Using OpenCV to detect a person
 We used information found on this website : [Pedestrian detection](https://www.pyimagesearch.com/2015/11/09/pedestrian-detection-opencv/)
 
 We then used the code from the website, and modified it a bit so that we can directly give an image without saving it on the raspberry to gain time. (To take a picture without saving it, [documentation here](https://www.pyimagesearch.com/2015/03/30/accessing-the-raspberry-pi-camera-with-opencv-and-python/)) 
@@ -88,12 +96,12 @@ If xA and xB are higher than the middle value, the person is too much to the rig
 Else : (xB cannot be smaller than xA so the only possibility left is xA<200 and xB>200)
 We shoot because the person is centered.
 
-### Wheight problems
+# Wheight problems
 First, we tried to put all of the elements on a box, which was attached to the drone. The box was weighting 0.592g. It was too much and the drone was barely taking off. 
 
 So we decided to change the box configuration, to split components in two boxes, one on the ground, which will be called mission control and one attached to the drone, shuttle control. The final wheight of the shuttle box was 0.280g. The BB gun wheighting 300g we decided to finish the project without it, and light up a LED on mission control in case of shootings.
 
-### Communication between both Raspberries
+# Communication between both Raspberries
 Changing the configuration and splitting things up in two boxes required implementing a client/server communication using sockets. You’ll find information in the code which is well commented.
 
 There is two communication taking place : 
@@ -102,20 +110,45 @@ There is two communication taking place :
 
 In Mission control, to allow the raspberry to perform the stabilisation and other tasks, a thread was required. It allows another process to send the required information to the shuttle while the systems continues to perform other tasks.
 
-### Going further
-#### Using the accelerometer to stabilise the drone
+# Other components
+## Battery for the shuttle control raspberry
+5 V, 2.5 A battery as light as possible
+![battery](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/batterie.jpg?raw=true)
+
+
+
+# Going further
+## Using the accelerometer to stabilise the drone
 Our drone was not able to stabilise because of a GPS malfunction. We decided to buy a 6 axis accelerometer and use it to counterbalance wrong flying operations.
 After some research, we did not find information on the web to use our 6 axis accelerometer with Grovepi. The accelerometer had to be attached to GPIO in most of the documentation [(documentation here)](https://github.com/mwbritton/Raspberry-Pi-4x4-in-Schools-Project/blob/master/LSM6DS3.py), and we didn’t want that. Adapting the code was quite challenging and the tests to stabilise the drone would be time consuming so we decided to skip this step and continue other tasks.
 
 Because of the stabilisation, we were not able to perform a full test of the application. A script was made to test the person recognition only.
 
-#### Improve flying commands
+## Improve flying commands
 It would be interesting to master flying operations to the fullest, to be able to perform soft take off, soft landing, and improve knowledge on flying. It is really time consuming because the drone has to be flown each time and the flying varies from time to time.
 
-#### Shoot with a BB Gun
+## Shoot with a BB Gun
 To shoot, we imagined the following setup : 
 * Required : Very light electric BB gun with battery, closes the circuit when the trigger is pressed to shoot.
 * Tape the BB gun's trigger to close the circuit and make it shoot non stop
 * Place the relay in the circuit, and close it only when shooting is necessary
 
 ![BB gun](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/681E3E3B-627B-4355-9CF6-FC6F681EBF6C.jpeg?raw=true)
+
+
+
+## Project Pictures
+
+![1st version box](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boite-version1.jpg?raw=true)
+![1st version 2](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boitierv1-2.jpg?raw=true)
+![1st version 3](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boitierv1-3.jpg?raw=true)
+_First version of the shuttle control box, containing everything but weighting too much_
+
+
+![Jeremie working](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/jeremie.png?raw=true)
+_Jérémie working_
+![Love at first sight](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/amour.jpg?raw=true)
+_Love at first sight, we would like to thank our pro welder Eric aka Le Poto Rico_
+
+
+
