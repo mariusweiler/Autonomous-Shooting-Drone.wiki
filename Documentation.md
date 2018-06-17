@@ -21,9 +21,6 @@ Either in Shuttle controll or in Mission controll you'll the following files :
 - Buzzer
   Script Controlling the buzzer to emit music during the flight
 
-### The flightController script
-This file 
-
 ### Installing NOOBS on the Raspberry
 To work with the OpenCV library, we had to use a 64GB (32GB could be used) SD card. We then had to install Noobs following instructions on the raspberry official website : [Install Noobs](https://www.raspberrypi.org/learning/software-guide/)
 
@@ -55,21 +52,40 @@ Low : 117
 
 We then wired the electric board to the Raspberry's Grovepi : 
 UP/DOWN command : 
-
 LEFT/RIGHT command : 
-
 FORWARD/BACKWARD command : 
-
 SLIDE LEFT/SLIDE RIGHT command : 
 
 
 
 ### Using OpenCV to detect a person
+We used information found on this website : [Pedestrian detection](https://www.pyimagesearch.com/2015/11/09/pedestrian-detection-opencv/)
 
-### Using the gyroscope to stabilise the drone
+We then used the code from the website, and modified it a bit so that we can directly give an image without saving it on the raspberry to gain time. We tried the code and got this result : 
+<<img de jerem 1>>
+_For this image, the result is an array : []_
+<<img de jerem 2>>
+_For this image, the result is an array : []_
+
+we clearly identified the return values from the pedestrianDetection function, which gives an array with : 
+* xA
+* yA
+* xB
+* yB
+<< image de xa xb ya yb>>
+
+To center the person, we just need to identify the amount of margin between the person and the rectangle given by the pedestrian detection. We evaluated it to 25px. Then we need to add 25 to xA and substract 25 to xB.
+
+Finally we need to check : 
+If xA and xB are lower than the middle value (200px). If yes, we move to the left.
+If xA and xB are higher than the middle value, the person is too much to the right so we move to the right.
+Else : (xB cannot be smaller than xA so the only possibility left is xA<200 and xB>200)
+We shoot because the person is centered.
 
 ### Wheight problems
+After our first tests 
 
 ### Communication between both Raspberries
 
-### Connection to GitHub
+### Going further
+#### Using the gyroscope to stabilise the drone
