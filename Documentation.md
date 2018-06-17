@@ -2,21 +2,20 @@
 The main script manages the flight, and uses other Scripts and Classes to communicate with the devices it needs.
 
 In Mission controll you'll the following files :
-
-- Flight Controller
+* Flight Controller
   Main Script, manage the whole flight and actions, uses others classes to perform specific actions
-
-- Flight Commands
+* Flight Commands
   Class containing all the flights commands, to move the drone. It's a class so we can use class variables in the Script
-
-- Captor Management
+* Captor Management
   Class managing all the sensors used during the flight. It's a class so we can use class variables in the Script
-
-- Pedestrian Detection
-  Script performing the person detection and returning the x and y (horizontal sides) coordinates of the rectangle containing the person
-
-- LCD Controll
+* LCD Controll
   Script Controlling the LCD to display live informations
+* Communication Management class (Threaded)
+  Threaded class managing 
+* Flight Server class
+  Class managing the received data from the drone 
+* Test Detection script
+  Script to try the person detection and get the values of the position of the rectangle around the person. Empty if nobody is found.
 
 ![Shuttle controll box](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boite-shuttle.jpg?raw=true)
 _Shuttle control Box_
