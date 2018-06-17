@@ -18,9 +18,6 @@ In Mission controll you'll the following files :
 - LCD Controll
   Script Controlling the LCD to display live informations
 
-- Buzzer
-  Script Controlling the buzzer to emit music during the flight
-
 ![Shuttle controll box](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boite-shuttle.jpg?raw=true)
 _Shuttle control Box_
 
@@ -112,6 +109,11 @@ First, we tried to put all of the elements on a box, which was attached to the d
 
 So we decided to change the box configuration, to split components in two boxes, one on the ground, which will be called mission control and one attached to the drone, shuttle control. The final wheight of the shuttle box was 0.280g. The BB gun wheighting 300g we decided to finish the project without it, and light up a LED on mission control in case of shootings.
 
+![1st version box](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boite-version1.jpg?raw=true)
+![1st version 2](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boitierv1-2.jpg?raw=true)
+![1st version 3](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boitierv1-3.jpg?raw=true)
+_First version of the shuttle control box, containing everything but weighting too much_
+
 # Communication between both Raspberries
 Changing the configuration and splitting things up in two boxes required implementing a client/server communication using sockets. You’ll find information in the code which is well commented.
 
@@ -150,16 +152,10 @@ To shoot, we imagined the following setup :
 
 ## Project Pictures
 
-![1st version box](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boite-version1.jpg?raw=true)
-![1st version 2](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boitierv1-2.jpg?raw=true)
-![1st version 3](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/boitierv1-3.jpg?raw=true)
-_First version of the shuttle control box, containing everything but weighting too much_
-
 
 ![Jeremie working](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/jeremie.png?raw=true)
 _Jérémie working_
 ![Love at first sight](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/amour.jpg?raw=true)
 _Love at first sight, we would like to thank our pro welder Eric aka Le Poto Rico_
 ![rico](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/rico-soude.jpg?raw=true)
-
 
