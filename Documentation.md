@@ -1,6 +1,8 @@
 # Code architecture
 The main script manages the flight, and uses other Scripts and Classes to communicate with the devices it needs.
 
+![communication](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/6A722787-69AB-48B1-9EF7-7C1B62F36E7B.jpeg?raw=true)
+
 In Mission controll you'll the following files :
 * Flight Controller
   Main Script, manage the whole flight and actions, uses others classes to perform specific actions
