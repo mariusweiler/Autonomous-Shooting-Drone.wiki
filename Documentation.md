@@ -87,10 +87,11 @@ We used information found on this website : [Pedestrian detection](https://www.p
 We then used the code from the website, and modified it a bit so that we can directly give an image without saving it on the raspberry to gain time. (To take a picture without saving it, [documentation here](https://www.pyimagesearch.com/2015/03/30/accessing-the-raspberry-pi-camera-with-opencv-and-python/)) 
 
 We tried the code and got this result : 
-<<img de jerem 1>>
-_For this image, the result is an array : []_
-<<img de jerem 2>>
-_For this image, the result is an array : []_
+![jerem1](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/25DE3158-F234-4E02-8225-1F5BA00656E0.png?raw=true)
+_For this image, the result is an array : [234,11,353,249] (image is rotated 180 degres when analyzed)_
+
+![jerem2](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/50DF6DCB-23B0-41BB-8009-FBA805E1C3ED.png?raw=true)
+_For this image, the result is an array : [49,25,168,262] (image is rotated 180 degres when analyzed)_
 
 we clearly identified the return values from the pedestrianDetection function, which gives an array with : 
 * xA
@@ -161,4 +162,3 @@ _Jérémie working_
 ![Love at first sight](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/amour.jpg?raw=true)
 _Love at first sight, we would like to thank our pro welder Eric aka Le Poto Rico_
 ![rico](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/rico-soude.jpg?raw=true)
-
