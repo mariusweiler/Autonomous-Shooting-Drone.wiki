@@ -39,7 +39,8 @@ To work with the OpenCV library, we had to use a 64GB (32GB could be used) SD ca
 # Wiring the raspberry to the DJI remote
 To move the Drone, the remote of the DJI was opened and we took out the main board with needed components.
 The idea is to replace the potentiometers by the raspberry's Groovepi analog PWM outputs.
-
+![potentiometers](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/telecommande.jpg?raw=true)
+_4 Potentiometers of the remote, with ground - signal - 3.3V wires _
 <<photo de la tele commentée>>
 _DJI Phantom 2 remote opened, with components_
 
@@ -150,6 +151,7 @@ _First version of the shuttle control box, containing everything but weighting t
 _Jérémie working_
 ![Love at first sight](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/amour.jpg?raw=true)
 _Love at first sight, we would like to thank our pro welder Eric aka Le Poto Rico_
+![rico](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/rico-soude.jpg?raw=true)
 
 
 
