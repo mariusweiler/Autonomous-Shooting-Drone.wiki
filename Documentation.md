@@ -103,7 +103,7 @@ In Mission control, to allow the raspberry to perform the stabilisation and othe
 ### Going further
 #### Using the accelerometer to stabilise the drone
 Our drone was not able to stabilise because of a GPS malfunction. We decided to buy a 6 axis accelerometer and use it to counterbalance wrong flying operations.
-After some research, we did not find information on the web to use our 6 axis accelerometer with Grovepi. The accelerometer had to be attached to GPIO in most of the documentation, and we didn’t want that. Adapting the code was quite challenging and the tests to stabilise the drone would be time consuming so we decided to skip this step and continue other tasks.
+After some research, we did not find information on the web to use our 6 axis accelerometer with Grovepi. The accelerometer had to be attached to GPIO in most of the documentation [(documentation here)](https://github.com/mwbritton/Raspberry-Pi-4x4-in-Schools-Project/blob/master/LSM6DS3.py), and we didn’t want that. Adapting the code was quite challenging and the tests to stabilise the drone would be time consuming so we decided to skip this step and continue other tasks.
 
 Because of the stabilisation, we were not able to perform a full test of the application. A script was made to test the person recognition only.
 
