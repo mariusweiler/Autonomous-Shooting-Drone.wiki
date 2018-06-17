@@ -83,9 +83,26 @@ Else : (xB cannot be smaller than xA so the only possibility left is xA<200 and 
 We shoot because the person is centered.
 
 ### Wheight problems
-After our first tests 
+First, we tried to put all of the elements on a box, which was attached to the drone. The box was weighting 0.592g. It was too much and the drone was barely taking off. 
+
+So we decided to change the box configuration, to split components in two boxes, one on the ground, which will be called mission control and one attached to the drone, shuttle control. The final wheight of the shuttle box was 0.280g. The BB gun wheighting 300g we decided to finish the project without it, and light up a LED on mission control in case of shootings.
 
 ### Communication between both Raspberries
+Changing the configuration and splitting things up in two boxes required implementing a client/server communication using sockets. You’ll find information in the code which is well commented.
+
+There is two communication taking place : 
+* Mission control asks what it needs using a integer value.
+* Shuttle control sends the required information to mission control.
+
+In Mission control, to allow the raspberry to perform the stabilisation and other tasks, a thread was required. It allows another process to send the required information to the shuttle while the systems continues to perform other tasks.
 
 ### Going further
-#### Using the gyroscope to stabilise the drone
+#### Using the accelerometer to stabilise the drone
+Our drone was not able to stabilise because of a GPS malfunction. We decided to buy a 6 axis accelerometer and use it to counterbalance wrong flying operations.
+After some research, we did not find information on the web to use our 6 axis accelerometer with Grovepi. The accelerometer had to be attached to GPIO in most of the documentation, and we didn’t want that. Adapting the code was quite challenging and the tests to stabilise the drone would be time consuming so we decided to skip this step and continue other tasks.
+
+Because of the stabilisation, we were not able to perform a full test of the application. A script was made to test the person recognition only.
+
+#### Improve flying commands
+It would be interesting to master flying operations to the fullest, to be able to perform soft take off, soft landing, and improve knowledge on flying. It is really time consuming because the drone has to be flown each time and the flying varies from time to time.
+
