@@ -87,10 +87,14 @@ We used information found on this website : [Pedestrian detection](https://www.p
 We then used the code from the website, and modified it a bit so that we can directly give an image without saving it on the raspberry to gain time. (To take a picture without saving it, [documentation here](https://www.pyimagesearch.com/2015/03/30/accessing-the-raspberry-pi-camera-with-opencv-and-python/)) 
 
 We tried the code and got this result : 
+
 ![jerem1](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/25DE3158-F234-4E02-8225-1F5BA00656E0.png?raw=true)
+
 _For this image, the result is an array : [234,11,353,249] (image is rotated 180 degres when analyzed)_
 
+
 ![jerem2](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/50DF6DCB-23B0-41BB-8009-FBA805E1C3ED.png?raw=true)
+
 _For this image, the result is an array : [49,25,168,262] (image is rotated 180 degres when analyzed)_
 
 we clearly identified the return values from the pedestrianDetection function, which gives an array with : 
@@ -98,7 +102,9 @@ we clearly identified the return values from the pedestrianDetection function, w
 * yA
 * xB
 * yB
-<< image de xa xb ya yb>>
+
+![xa xb ya yb](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/A62BF4E9-D950-4E84-A463-373A0F9B3B5D.jpeg?raw=true)
+
 
 To center the person, we just need to identify the amount of margin between the person and the rectangle given by the pedestrian detection. We evaluated it to 25px. Then we need to add 25 to xA and substract 25 to xB.
 
