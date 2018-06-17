@@ -1,7 +1,7 @@
 ### Code architecture
 The main script manages the flight, and uses other Scripts and Classes to communicate with the devices it needs.
 
-Either in Shuttle controll or in Mission controll you'll the following files :
+In Mission controll you'll the following files :
 
 - Flight Controller
   Main Script, manage the whole flight and actions, uses others classes to perform specific actions
@@ -20,6 +20,10 @@ Either in Shuttle controll or in Mission controll you'll the following files :
 
 - Buzzer
   Script Controlling the buzzer to emit music during the flight
+
+In Shuttle controll you'll the following files :
+
+- 
 
 ### Installing NOOBS on the Raspberry
 To work with the OpenCV library, we had to use a 64GB (32GB could be used) SD card. We then had to install Noobs following instructions on the raspberry official website : [Install Noobs](https://www.raspberrypi.org/learning/software-guide/)
@@ -105,4 +109,3 @@ Because of the stabilisation, we were not able to perform a full test of the app
 
 #### Improve flying commands
 It would be interesting to master flying operations to the fullest, to be able to perform soft take off, soft landing, and improve knowledge on flying. It is really time consuming because the drone has to be flown each time and the flying varies from time to time.
-
