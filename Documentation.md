@@ -43,9 +43,10 @@ To work with the OpenCV library, we had to use a 64GB (32GB could be used) SD ca
 To move the Drone, the remote of the DJI was opened and we took out the main board with needed components.
 The idea is to replace the potentiometers by the raspberry's Groovepi analog PWM outputs.
 ![potentiometers](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/telecommande.jpg?raw=true)
-_4 Potentiometers of the remote, with ground - signal - 3.3V wires _
+_ 4 Potentiometers of the remote, with ground - signal - 3.3V wires _
 
 ![remote opened](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/887BAF58-D2D4-4F45-AB55-AC30E7D3F68F.jpeg?raw=true)
+
 _DJI Phantom 2 remote opened, with components_
 
 The main board works like this : 
