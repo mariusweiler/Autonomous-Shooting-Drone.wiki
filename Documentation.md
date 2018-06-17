@@ -55,6 +55,7 @@ An electronic card was built :
 
 _Wiring diagram of the card_
 
+![card wired](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/plaquette-telecommande.jpg?raw=true)
 _Picture of the card_
 
 We then calculated the max, middle and min values OF PWM to be sent by the raspberry to simulate the potentiometers : 
