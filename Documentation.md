@@ -111,3 +111,9 @@ Because of the stabilisation, we were not able to perform a full test of the app
 
 #### Improve flying commands
 It would be interesting to master flying operations to the fullest, to be able to perform soft take off, soft landing, and improve knowledge on flying. It is really time consuming because the drone has to be flown each time and the flying varies from time to time.
+
+#### Shoot with a BB Gun
+To shoot, we imagined the following setup : 
+* Required : Very light electric BB gun with battery, closes the circuit when the trigger is pressed to shoot.
+* Tape the BB gun's trigger to close the circuit and make it shoot non stop
+* Place the relay in the circuit, and close it only when shooting is necessary
