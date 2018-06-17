@@ -55,8 +55,11 @@ Low : 117
 
 We then wired the electric board to the Raspberry's Grovepi : 
 UP/DOWN command : 
+
 LEFT/RIGHT command : 
+
 FORWARD/BACKWARD command : 
+
 SLIDE LEFT/SLIDE RIGHT command : 
 
 
