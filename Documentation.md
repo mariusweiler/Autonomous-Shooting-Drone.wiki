@@ -117,3 +117,5 @@ To shoot, we imagined the following setup :
 * Required : Very light electric BB gun with battery, closes the circuit when the trigger is pressed to shoot.
 * Tape the BB gun's trigger to close the circuit and make it shoot non stop
 * Place the relay in the circuit, and close it only when shooting is necessary
+
+![BB gun](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/681E3E3B-627B-4355-9CF6-FC6F681EBF6C.jpeg?raw=true)
