@@ -66,7 +66,8 @@ sudo apt-get install python-opencv
 [Documentation here](https://www.raspberrypi.org/documentation/configuration/camera.md)
 
 ## Copy the code and run it
-Download the code from the gitHub repository and run first flightcontroller from Mission Control then shuttleflightcontroller from Shuttle Control
-**USING PYTHON2, THIS CODE ONLY WORK FOR PYTHON2** as it uses multiple groovepis which are not supported in Python3
+* Download the code from the gitHub repository
+* Then run first flightcontroller from Mission Control then shuttleflightcontroller from Shuttle Control
+* **USING PYTHON2, THIS CODE ONLY WORK FOR PYTHON2** as it uses multiple groovepis which are not supported in Python3
 
 
