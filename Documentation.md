@@ -57,13 +57,13 @@ The main board works like this :
 
 As the PWM output is a 8 bit output (from 0 to 255), 255 mean that 5V will be sent. 
 The remote's potentiometers output values between 1.3V to 2V.
-So, to maximise the PWM precision, we need to divide the 5V to 2.5V using resistor wired in parallel.
-Also, to smoothen the PWM to a constant voltage output we will also add a .. microfarad capacitor.
+So, to maximise the PWM precision, we need to divide the 5V to 2.5V using 15KHoms resistor wired in parallel.
+Also, to smoothen the PWM to a constant voltage output we will also add a 10 microfarad capacitor.
 
 An electronic card was built : 
 
 ![wiring diagram](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/CA179115-2951-4323-856D-BA92E8207C82.jpeg?raw=true)
-_Wiring diagram of the card_
+_Wiring diagram of the card with 10 microfarad capacitors and 15 KHoms resistors _
 
 ![card wired](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/plaquette-telecommande.jpg?raw=true)
 _Picture of the card_
