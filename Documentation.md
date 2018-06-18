@@ -69,9 +69,10 @@ _Wiring diagram of the card_
 _Picture of the card_
 
 We then calculated the max, middle and min values OF PWM to be sent by the raspberry to simulate the potentiometers : 
-High : 204
-Middle : 164
-Low : 117
+*High : 204
+*Middle : 164
+*Low : 117
+
 
 We then wired the electric board to the Raspberry's Grovepi : 
 * UP/DOWN command : GrovePi 2 - D3
@@ -103,14 +104,16 @@ we clearly identified the return values from the pedestrianDetection function, w
 * xB
 * yB
 
-![xa xb ya yb](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/A62BF4E9-D950-4E84-A463-373A0F9B3B5D.jpeg?raw=true)
+![xa xb ya yb](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/2ED67A7D-1F14-4F41-975F-037F9561339A.jpeg?raw=true)
 
 
 To center the person, we just need to identify the amount of margin between the person and the rectangle given by the pedestrian detection. We evaluated it to 25px. Then we need to add 25 to xA and substract 25 to xB.
 
 Finally we need to check : 
 If xA and xB are lower than the middle value (200px). If yes, we move to the left.
+
 If xA and xB are higher than the middle value, the person is too much to the right so we move to the right.
+
 Else : (xB cannot be smaller than xA so the only possibility left is xA<200 and xB>200)
 We shoot because the person is centered.
 
@@ -125,6 +128,8 @@ So we decided to change the box configuration, to split components in two boxes,
 _First version of the shuttle control box, containing everything but weighting too much_
 
 # Communication between both Raspberries
+![communication](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/6A722787-69AB-48B1-9EF7-7C1B62F36E7B.jpeg?raw=true)
+
 Changing the configuration and splitting things up in two boxes required implementing a client/server communication using sockets. You’ll find information in the code which is well commented.
 
 There is two communication taking place : 
@@ -161,14 +166,14 @@ To shoot, we imagined the following setup :
 
 
 ## Project Pictures
-
+(Non-useful information)
 
 ![Jeremie working](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/jeremie.png?raw=true)
 
 _Jérémie working_
 
 ![Love at first sight](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/amour.jpg?raw=true)
-_Love at first sight, we would like to thank our pro welder Eric aka Le Poto Rico_
+_**Love at first sight**, we would like to thank our pro welder Eric_
 
 
 ![rico](https://github.com/mariusweiler/Autonomous-Shooting-Drone/blob/master/images/rico-soude.jpg?raw=true)
